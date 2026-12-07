@@ -86,7 +86,7 @@ def build_bikes(ROOT):
         style = re.search(r'<style>.*?</style>', home, re.S).group(0)
         header = re.search(r'<header class="site-header">.*?</header>', home, re.S).group(0)
         header = re.sub(r'href="#', 'href="%s#' % d['home'], header)
-        header = re.sub(r'<div class="lang">.*?</div>', '<div class="lang">%s</div>' % ''.join(
+        header = re.sub(r'<div class="lang"[^>]*>.*?</div>', '<div class="lang" onclick="this.classList.toggle(\'open\')">%s</div>' % ''.join(
             '<span>%s</span>' % l.upper() if l == lang else '<a href="%s" hreflang="%s">%s</a>' % (T[l]['path'], l, l.upper()) for l in ('ru', 'en')), header, flags=re.S)
         footer = re.search(r'<footer>.*?</footer>', home, re.S).group(0)
         url = ORIGIN + d['path']

@@ -103,6 +103,7 @@ h1,h2,h3{margin:0;letter-spacing:-.02em;text-wrap:balance;}
 .lang a{color:var(--muted);}
 .lang a:hover{color:#fff;}
 .head-cta{padding:9px 18px;border-radius:999px;font-size:14px;}
+.head-bike{display:none;}
 
 /* ---------- hero ---------- */
 .hero{padding:70px 0 34px;}
@@ -274,6 +275,16 @@ footer .logo svg{width:24px;height:24px;}
   .mbar .sq{width:52px;padding:0;}
   .mbar .sq svg{width:22px;height:22px;}
   .head-cta{display:none;}
+  /* 07.12: на телефоне — мопед слева от языка, языки в одну кнопку */
+  .head-bike{display:flex;align-items:center;justify-content:center;width:40px;height:33px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:18px;}
+  .head-right{gap:8px;}
+  .lang{position:relative;overflow:visible;}
+  .lang span{border-radius:999px;cursor:pointer;}
+  .lang span::after{content:" ▾";font-size:10px;}
+  .lang a{display:none;}
+  .lang.open a{display:block;position:absolute;right:-1px;min-width:100%;text-align:center;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;z-index:50;color:#fff;}
+  .lang.open a:nth-of-type(1){top:calc(100% + 6px);}
+  .lang.open a:nth-of-type(2){top:calc(200% + 12px);}
   .hero{padding-top:44px;}
   .perks{gap:14px;}
   .grid{grid-template-columns:minmax(0,1fr);}
@@ -321,7 +332,8 @@ footer .logo svg{width:24px;height:24px;}
       <a href="/en/bikes/">🛵 Bikes</a>
     </nav>
     <div class="head-right">
-      <div class="lang"><a href="/arenda-sedana-nyachang/" hreflang="ru">RU</a><span>EN</span><a href="/vi/" hreflang="vi">VI</a></div>
+      <a class="head-bike" href="/en/bikes/" aria-label="Bikes">🛵</a>
+      <div class="lang" onclick="this.classList.toggle('open')"><a href="/arenda-sedana-nyachang/" hreflang="ru">RU</a><span>EN</span><a href="/vi/" hreflang="vi">VI</a></div>
       <a class="btn btn-outline-accent head-cta" href="/en/#book">Book now</a>
     </div>
   </div>
