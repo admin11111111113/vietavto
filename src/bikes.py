@@ -4,7 +4,8 @@ import io, os, re, html
 
 ORIGIN = 'https://vietavto.pro'
 PHOTOS = ['lineup.jpg', 'red.jpg', 'blue.jpg', 'white.jpg', 'black.jpg', 'mint.jpg', 'beige.jpg', 'basket.jpg']
-TG = 'https://t.me/VINMOTO'
+TG = 'https://t.me/portugalskiy_korablik'   # 07.12 владелец: писать по мото ему
+CH = 'https://t.me/VINMOTO'
 
 T = {
  'ru': {
@@ -137,7 +138,8 @@ def build_bikes(ROOT):
 </div></section>
 <div class="wrap"><section class="contact" id="contact"><div>
   <h2>{esc(d['book_h'])}</h2><p>{esc(d['book_p'])}</p>
-  <div class="contact-list"><a href="{TG}" target="_blank" rel="noopener nofollow">Telegram: t.me/VINMOTO</a></div>
+  <div class="contact-list"><a href="{TG}" target="_blank" rel="noopener nofollow">Telegram: @portugalskiy_korablik</a>
+  <a href="{CH}" target="_blank" rel="noopener nofollow">{esc(d['btn_ch'])}: t.me/VINMOTO</a></div>
 </div><div class="contact-actions">
   <a class="btn btn-accent" href="{TG}" target="_blank" rel="noopener nofollow">{esc(d['btn_tg'])}</a>
   <a class="btn" href="{d['home']}#fleet">{esc(d['cars'])}</a>
