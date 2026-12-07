@@ -137,9 +137,7 @@ def build_bikes(ROOT):
 </div></section>
 <div class="wrap"><section class="contact" id="contact"><div>
   <h2>{esc(d['book_h'])}</h2><p>{esc(d['book_p'])}</p>
-  <div class="contact-list"><a href="{TG}" target="_blank" rel="noopener nofollow">Telegram: t.me/VINMOTO</a>
-  <a href="https://t.me/portugalskiy_korablik" target="_blank" rel="noopener nofollow">Telegram: @portugalskiy_korablik</a>
-  <a href="https://t.me/helgabur" target="_blank" rel="noopener nofollow">Telegram: @helgabur</a></div>
+  <div class="contact-list"><a href="{TG}" target="_blank" rel="noopener nofollow">Telegram: t.me/VINMOTO</a></div>
 </div><div class="contact-actions">
   <a class="btn btn-accent" href="{TG}" target="_blank" rel="noopener nofollow">{esc(d['btn_tg'])}</a>
   <a class="btn" href="{d['home']}#fleet">{esc(d['cars'])}</a>
