@@ -76,6 +76,8 @@ CSS = '''<style>
 .bk-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid var(--line);}
 .bk-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;}
 .bk-sec{margin-top:26px;}
+.page-bg img{object-position:center 60%;}
+@media (max-width:760px){ .page-bg img{object-fit:contain;object-position:center 120px;} }
 .bk-hero-img{display:block;width:100%;max-width:760px;margin-top:22px;border-radius:20px;border:1px solid var(--line);}
 .bk-poster{display:block;width:100%;max-width:640px;margin:0 auto;border-radius:20px;border:1px solid var(--line);}
 </style>'''
@@ -125,7 +127,6 @@ def build_bikes(ROOT):
   <h1>{esc(d['h1'])}</h1>
   <p class="lede">{esc(d['lead'])}</p>
   <div class="bk-cta"><a class="btn btn-accent" href="{TG}" target="_blank" rel="noopener nofollow">{esc(d['btn_tg'])}</a></div>
-  <img class="bk-hero-img" src="/images/bikes/lineup_wide.jpg" alt="VinFast Evo — {esc(d['h1'])}">
 </div></section>
 <section class="block"><div class="wrap">
   <h2>{esc(d['models_h'])}</h2>
