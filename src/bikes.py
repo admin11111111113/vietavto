@@ -24,7 +24,7 @@ T = {
   'inc_h': 'В комплекте бесплатно',
   'inc': ['2 шлема', '2 дождевика', 'Держатель для телефона', 'Зарядное устройство'],
   'cond_h': 'Условия',
-  'cond': ['Копия или фото паспорта', 'Возвратный депозит $200', 'Оплата: донги, доллары, евро или криптовалюта', 'Доставка в отель Нячанга бесплатно при аренде от 3 дней', 'Доставка в Камрань — по договорённости'],
+  'cond': ['Копия или фото паспорта', 'Возвратный депозит $200', 'Оплата: донги, доллары, евро или криптовалюта', 'Доставка в отель Нячанга бесплатно при аренде от 2 дней', 'Доставка в Камрань — по договорённости'],
   'photos_h': 'Фото байков',
   'book_h': 'Забронировать байк',
   'book_p': 'Напишите в Telegram даты и адрес отеля — ответим и привезём байк.',
@@ -49,7 +49,7 @@ T = {
   'inc_h': 'Included free',
   'inc': ['2 helmets', '2 raincoats', 'Phone holder', 'Charger'],
   'cond_h': 'Terms',
-  'cond': ['Copy or photo of your passport', 'Refundable deposit $200', 'Pay in VND, USD, EUR or crypto', 'Free delivery to Nha Trang hotels for rentals of 3+ days', 'Delivery to Cam Ranh — by arrangement'],
+  'cond': ['Copy or photo of your passport', 'Refundable deposit $200', 'Pay in VND, USD, EUR or crypto', 'Free delivery to Nha Trang hotels for rentals of 2+ days', 'Delivery to Cam Ranh — by arrangement'],
   'photos_h': 'Photos',
   'book_h': 'Book a scooter',
   'book_p': 'Message us on Telegram with your dates and hotel — we will reply and bring the scooter.',
@@ -76,6 +76,7 @@ CSS = '''<style>
 .bk-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;border:1px solid var(--line);}
 .bk-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;}
 .bk-sec{margin-top:26px;}
+.bk-poster{display:block;width:100%;max-width:640px;margin:0 auto;border-radius:20px;border:1px solid var(--line);}
 </style>'''
 
 
@@ -131,6 +132,9 @@ def build_bikes(ROOT):
     <div class="bk-card"><h3>{esc(d['price_h'])}</h3>{prices}</div>
     <div class="bk-card"><h3>{esc(d['inc_h'])}</h3>{lst(d['inc'])}<h3 class="bk-sec">{esc(d['cond_h'])}</h3>{lst(d['cond'])}</div>
   </div>
+</div></section>
+<section class="block"><div class="wrap">
+  <a href="/images/bikes/poster.jpg" target="_blank"><img class="bk-poster" src="/images/bikes/poster.jpg" alt="VIN moto — {esc(d['price_h'])}" loading="lazy"></a>
 </div></section>
 <section class="block"><div class="wrap">
   <h2>{esc(d['photos_h'])}</h2>
