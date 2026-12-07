@@ -32,6 +32,10 @@ S = {
  'about_p2': ('Цены на прокат авто в Нячанге — от 700 000 ₫ в сутки, депозит $200 по провинции и $400 для поездок по всему Вьетнаму. Машину передаём в отеле, по адресу в Нячанге или в аэропорту Камрань (CXR). Для аренды нужны паспорт, международное и национальное водительское удостоверение.', 'Car hire prices in Nha Trang start at 700,000 ₫ per day, with a $200 deposit within the province and $400 for trips across Vietnam. We hand over the car at your hotel, an address in Nha Trang or Cam Ranh airport (CXR). You need a passport, an International Driving Permit and your national licence.'),
  'nav_fleet': ('Автопарк', 'Fleet'), 'nav_terms': ('Условия', 'Terms'), 'nav_faq': ('Вопросы', 'FAQ'), 'nav_contact': ('Контакты', 'Contacts'),
  'nav_book': ('Забронировать', 'Book now'),
+ 'nav_bikes': ('Байки', 'Bikes'),
+ 'bikes_href': ('/bikes/', '/en/bikes/'),
+ 'bikes_banner': ('Нужен байк? Электробайки VinFast в аренду — от 200 000 ₫ в день, можно без прав', 'Need a scooter? VinFast e-bikes for rent — from 200,000 ₫ a day, no licence needed'),
+ 'bikes_more': ('Смотреть байки и цены', 'See bikes & prices'),
  'pill': ('Свой автопарк в Нячанге', 'Our own fleet in Nha Trang'),
  'h1': ('Аренда авто в Нячанге', 'Car rental in Nha Trang'),
  'lede': ('Реальные машины из нашего парка — от городского электромобиля VinFast до 7-местного минивэна. Без посредников, с понятным депозитом и возвратом «бак в бак».',
@@ -461,6 +465,10 @@ def sitemap():
         for l in ('ru', 'en'):
             urls += ('  <url>\n    <loc>%s</loc>\n%s    <lastmod>%s</lastmod>\n    <changefreq>monthly</changefreq>\n'
                      '    <priority>0.8</priority>\n  </url>\n' % (landing_url(p, l), palts, today))
+    balts = ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (l, ORIGIN, p) for l, p in (('ru', '/bikes/'), ('en', '/en/bikes/')))
+    for p in ('/bikes/', '/en/bikes/'):
+        urls += ('  <url>\n    <loc>%s%s</loc>\n%s    <lastmod>%s</lastmod>\n    <changefreq>monthly</changefreq>\n'
+                 '    <priority>0.8</priority>\n  </url>\n' % (ORIGIN, p, balts, today))
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + urls + '</urlset>\n')
@@ -472,4 +480,5 @@ if __name__ == '__main__':
     for p in P.PAGES + car_pages():
         for l in ('ru', 'en'):
             print('built', build_landing(p, l))
+    import bikes; bikes.build_bikes(ROOT)
     sitemap()

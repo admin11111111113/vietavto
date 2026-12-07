@@ -24,7 +24,7 @@ S = {
  'about_h': 'Thuê xe tự lái tại Nha Trang',
  'about_p1': 'Thuê xe tự lái ở Nha Trang là cách thuận tiện nhất để khám phá bờ biển Khánh Hòa theo lịch của riêng bạn: bãi biển, đảo, thác nước và đèo lên Đà Lạt. VietAvto cho thuê xe từ đội xe riêng — từ xe điện VinFast VF3, VF5 đến Toyota Veloz, Mitsubishi Xpander 7 chỗ và MPV Kia Carnival.',
  'about_p2': 'Giá thuê xe tự lái tại Nha Trang từ 700.000 ₫/ngày, tiền cọc $200 trong tỉnh và $400 khi đi khắp Việt Nam. Giao xe tại khách sạn, địa chỉ ở Nha Trang hoặc sân bay Cam Ranh (CXR). Cần hộ chiếu, giấy phép lái xe quốc tế và bằng lái quốc gia.',
- 'nav_fleet': 'Đội xe', 'nav_terms': 'Điều kiện', 'nav_faq': 'Hỏi đáp', 'nav_contact': 'Liên hệ',
+ 'nav_bikes': 'Xe máy', 'bikes_href': '/en/bikes/', 'bikes_banner': 'Cần xe máy? Cho thuê xe máy điện VinFast — từ 200.000 ₫/ngày', 'bikes_more': 'Xem xe và giá', 'nav_fleet': 'Đội xe', 'nav_terms': 'Điều kiện', 'nav_faq': 'Hỏi đáp', 'nav_contact': 'Liên hệ',
  'nav_book': 'Đặt xe',
  'pill': 'Đội xe riêng tại Nha Trang',
  'h1': 'Thuê xe tự lái tại Nha Trang',
